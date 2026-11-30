@@ -1,0 +1,294 @@
+{
+  "stageId": "act3autochess_m11",
+  "boardCols": 21,
+  "boardRows": 19,
+  "light": {
+    "intensity": 3.0,
+    "color": [
+      0.9486815333366394,
+      0.9191176295280457,
+      1.0
+    ]
+  },
+  "materials": {
+    "MT_icewild": {
+      "name": "MT_icewild",
+      "isWater": false,
+      "mode": 0.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.020999999716877937,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        0.9904665350914001,
+        0.9852941036224365,
+        1.0
+      ],
+      "emissionColor": [
+        0.6647058725357056,
+        0.7216227054595947,
+        0.800000011920929,
+        1.0
+      ],
+      "textures": {
+        "_BumpMap": {
+          "file": "TX_icewild_N.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_EmissionMap": {
+          "file": "TX_icewild_E.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_icewild_A.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MetallicGlossMap": {
+          "file": "TX_icewild_M.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_icewild_reflection": {
+      "name": "MT_icewild_reflection",
+      "isWater": false,
+      "mode": 0.0,
+      "cutoff": 1.0,
+      "metallic": 1.0,
+      "smoothness": 1.0,
+      "bumpScale": 0.8999999761581421,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        0.8088235259056091,
+        0.8892495036125183,
+        1.0,
+        1.0
+      ],
+      "textures": {
+        "_BumpMap": {
+          "file": "TX_icewild_N.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_EmissionMap": {
+          "file": "TX_icewild_E.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_icewild_A.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MetallicGlossMap": {
+          "file": "TX_icewild_M.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_icewild_common": {
+      "name": "MT_icewild_common",
+      "isWater": false,
+      "mode": 1.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        0.25367647409439087,
+        0.469421923160553,
+        0.5,
+        1.0
+      ],
+      "textures": {
+        "_EmissionMap": {
+          "file": "TX_icewild_common_E.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_wild_common_A.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MetallicGlossMap": {
+          "file": "TX_icewild_common_M.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "chunks": [
+    {
+      "group": "BASE",
+      "material": "MT_icewild",
+      "meshFile": "BASE__MT_icewild.obj",
+      "verts": 38304,
+      "tris": 12768
+    },
+    {
+      "group": "BASE",
+      "material": "MT_icewild_common",
+      "meshFile": "BASE__MT_icewild_common.obj",
+      "verts": 240,
+      "tris": 80
+    },
+    {
+      "group": "BASE",
+      "material": "MT_icewild_reflection",
+      "meshFile": "BASE__MT_icewild_reflection.obj",
+      "verts": 7554,
+      "tris": 2518
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_icewild",
+      "meshFile": "HIDDEN_1__MT_icewild.obj",
+      "verts": 14238,
+      "tris": 4746
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_icewild_common",
+      "meshFile": "HIDDEN_1__MT_icewild_common.obj",
+      "verts": 18,
+      "tris": 6
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_icewild_reflection",
+      "meshFile": "HIDDEN_1__MT_icewild_reflection.obj",
+      "verts": 3708,
+      "tris": 1236
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_icewild",
+      "meshFile": "HIDDEN_2__MT_icewild.obj",
+      "verts": 10668,
+      "tris": 3556
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_icewild_common",
+      "meshFile": "HIDDEN_2__MT_icewild_common.obj",
+      "verts": 18,
+      "tris": 6
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_icewild_reflection",
+      "meshFile": "HIDDEN_2__MT_icewild_reflection.obj",
+      "verts": 3168,
+      "tris": 1056
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_icewild",
+      "meshFile": "HIDDEN_3__MT_icewild.obj",
+      "verts": 32172,
+      "tris": 10724
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_icewild_common",
+      "meshFile": "HIDDEN_3__MT_icewild_common.obj",
+      "verts": 84,
+      "tris": 28
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_icewild_reflection",
+      "meshFile": "HIDDEN_3__MT_icewild_reflection.obj",
+      "verts": 3579,
+      "tris": 1193
+    }
+  ]
+}

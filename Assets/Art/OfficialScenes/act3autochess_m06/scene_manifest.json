@@ -1,0 +1,518 @@
+{
+  "stageId": "act3autochess_m06",
+  "boardCols": 21,
+  "boardRows": 19,
+  "light": {
+    "intensity": 1.100000023841858,
+    "color": [
+      1.0,
+      0.9312034845352173,
+      0.8713092803955078
+    ]
+  },
+  "materials": {
+    "MT_AutochessSand": {
+      "name": "MT_AutochessSand",
+      "isWater": false,
+      "mode": 0.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "textures": {
+        "_BumpMap": {
+          "file": "TX_AutochessSand_N.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_AutochessSand_A.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MetallicGlossMap": {
+          "file": "TX_AutochessSand_M.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_AutochessSand_common": {
+      "name": "MT_AutochessSand_common",
+      "isWater": false,
+      "mode": 1.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "textures": {
+        "_MainTex": {
+          "file": "TX_AutochessSand_common_A.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_AutochessSand_sand": {
+      "name": "MT_AutochessSand_sand",
+      "isWater": false,
+      "mode": 2.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        0.44117647409439087,
+        0.4313327670097351,
+        0.424956738948822,
+        1.0
+      ],
+      "emissionColor": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "textures": {
+        "_MainTex": {
+          "file": "TX_AutochessSand_sand_A.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_AutochessSand_shuidi": {
+      "name": "MT_AutochessSand_shuidi",
+      "isWater": false,
+      "mode": 0.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "textures": {
+        "_BumpMap": {
+          "file": "TX_AutochessSand_shuidi_N.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_AutochessSand_shuidi_A.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_AutochessSand_grass": {
+      "name": "MT_AutochessSand_grass",
+      "isWater": false,
+      "mode": 1.0,
+      "cutoff": 0.49900001287460327,
+      "metallic": 0.0,
+      "smoothness": 0.10000000149011612,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "textures": {
+        "_BumpMap": {
+          "file": "TX_AutochessSand_Grass_N.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_AutochessSand_Grass_A.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MetallicGlossMap": {
+          "file": "TX_AutochessSand_Grass_M.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_AutochessSand_water": {
+      "name": "MT_AutochessSand_water",
+      "isWater": true,
+      "mode": 2.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.9750000238418579,
+      "bumpScale": 0.550000011920929,
+      "emissionEnabled": false,
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "emissionColor": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "textures": {
+        "_BumpMap": {
+          "file": "TX_SmoothWaves.png",
+          "scale": [
+            0.6000000238418579,
+            0.3700000047683716
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_CausticsTex": {
+          "file": "TX_Caustics256.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_WaterNoiseTex": {
+          "file": "TX_WaterNoise.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_AutochessSand_sand2": {
+      "name": "MT_AutochessSand_sand2",
+      "isWater": false,
+      "mode": 0.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "textures": {
+        "_BumpMap": {
+          "file": "TX_AutochessSand_background_N.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_AutochessSand_background_A.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "chunks": [
+    {
+      "group": "BASE",
+      "material": "MT_AutochessSand",
+      "meshFile": "BASE__MT_AutochessSand.obj",
+      "verts": 32001,
+      "tris": 10667
+    },
+    {
+      "group": "BASE",
+      "material": "MT_AutochessSand_common",
+      "meshFile": "BASE__MT_AutochessSand_common.obj",
+      "verts": 960,
+      "tris": 320
+    },
+    {
+      "group": "BASE",
+      "material": "MT_AutochessSand_grass",
+      "meshFile": "BASE__MT_AutochessSand_grass.obj",
+      "verts": 1224,
+      "tris": 408
+    },
+    {
+      "group": "BASE",
+      "material": "MT_AutochessSand_sand",
+      "meshFile": "BASE__MT_AutochessSand_sand.obj",
+      "verts": 921,
+      "tris": 307
+    },
+    {
+      "group": "BASE",
+      "material": "MT_AutochessSand_sand2",
+      "meshFile": "BASE__MT_AutochessSand_sand2.obj",
+      "verts": 981,
+      "tris": 327
+    },
+    {
+      "group": "BASE",
+      "material": "MT_AutochessSand_shuidi",
+      "meshFile": "BASE__MT_AutochessSand_shuidi.obj",
+      "verts": 453,
+      "tris": 151
+    },
+    {
+      "group": "BASE",
+      "material": "MT_AutochessSand_water",
+      "meshFile": "BASE__MT_AutochessSand_water.obj",
+      "verts": 9,
+      "tris": 3
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_AutochessSand",
+      "meshFile": "HIDDEN_1__MT_AutochessSand.obj",
+      "verts": 16131,
+      "tris": 5377
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_AutochessSand_common",
+      "meshFile": "HIDDEN_1__MT_AutochessSand_common.obj",
+      "verts": 72,
+      "tris": 24
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_AutochessSand_grass",
+      "meshFile": "HIDDEN_1__MT_AutochessSand_grass.obj",
+      "verts": 1839,
+      "tris": 613
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_AutochessSand_sand2",
+      "meshFile": "HIDDEN_1__MT_AutochessSand_sand2.obj",
+      "verts": 3,
+      "tris": 1
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_AutochessSand_shuidi",
+      "meshFile": "HIDDEN_1__MT_AutochessSand_shuidi.obj",
+      "verts": 3,
+      "tris": 1
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_AutochessSand",
+      "meshFile": "HIDDEN_2__MT_AutochessSand.obj",
+      "verts": 15942,
+      "tris": 5314
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_AutochessSand_common",
+      "meshFile": "HIDDEN_2__MT_AutochessSand_common.obj",
+      "verts": 72,
+      "tris": 24
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_AutochessSand_grass",
+      "meshFile": "HIDDEN_2__MT_AutochessSand_grass.obj",
+      "verts": 1161,
+      "tris": 387
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_AutochessSand_sand",
+      "meshFile": "HIDDEN_2__MT_AutochessSand_sand.obj",
+      "verts": 471,
+      "tris": 157
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_AutochessSand_sand2",
+      "meshFile": "HIDDEN_2__MT_AutochessSand_sand2.obj",
+      "verts": 24,
+      "tris": 8
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_AutochessSand_shuidi",
+      "meshFile": "HIDDEN_2__MT_AutochessSand_shuidi.obj",
+      "verts": 78,
+      "tris": 26
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_AutochessSand",
+      "meshFile": "HIDDEN_3__MT_AutochessSand.obj",
+      "verts": 46710,
+      "tris": 15570
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_AutochessSand_common",
+      "meshFile": "HIDDEN_3__MT_AutochessSand_common.obj",
+      "verts": 240,
+      "tris": 80
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_AutochessSand_grass",
+      "meshFile": "HIDDEN_3__MT_AutochessSand_grass.obj",
+      "verts": 3000,
+      "tris": 1000
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_AutochessSand_sand",
+      "meshFile": "HIDDEN_3__MT_AutochessSand_sand.obj",
+      "verts": 624,
+      "tris": 208
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_AutochessSand_sand2",
+      "meshFile": "HIDDEN_3__MT_AutochessSand_sand2.obj",
+      "verts": 159,
+      "tris": 53
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_AutochessSand_shuidi",
+      "meshFile": "HIDDEN_3__MT_AutochessSand_shuidi.obj",
+      "verts": 114,
+      "tris": 38
+    }
+  ]
+}

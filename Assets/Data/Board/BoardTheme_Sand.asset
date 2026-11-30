@@ -1,0 +1,195 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b6e6ee377cb1c74cb561adee31d5596, type: 3}
+  m_Name: BoardTheme_Sand
+  m_EditorClassIdentifier: Assembly-CSharp::ArkChess.Board.BoardThemeAsset
+  ThemeId: sand
+  DisplayName: Desert Oasis (map_autochesssand_res)
+  MainTerrainMaterial: {fileID: 2100000, guid: 19c04988f3fca1f4193044f2925f4df5, type: 2}
+  BackgroundMaterial: {fileID: 2100000, guid: b65e1264ac7083b45a359f1acd430b85, type: 2}
+  DecalMaterial: {fileID: 2100000, guid: 5de66fe33d650494481cc77f9f77aabf, type: 2}
+  WaterBedMaterial: {fileID: 2100000, guid: 9d511616fb80b1e45a21b1865f3eb415, type: 2}
+  WaterSurfaceMaterial: {fileID: 2100000, guid: f7320350e42d8c2419246a9582275f70, type: 2}
+  RoadElevation: 0.2
+  HighGroundElevation: 0.55
+  ForbiddenElevation: 0.45
+  PadElevation: 0.24
+  WaterBedElevation: -0.86
+  WaterSurfaceElevation: -0.25
+  BackgroundElevation: -0.95
+  BaseSkirtElevation: -0.9
+  DecalZOffset: 0.015
+  BackgroundUvScale: {x: 4, y: 4}
+  WaterBedTilesPerUv: 4
+  TerrainUvs:
+  - TerrainType: 1
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.004
+      y: 0.646
+      width: 0.07
+      height: 0.07
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.55
+      y: 0.752
+      width: 0.315
+      height: 0.066
+  - TerrainType: 2
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.033
+      y: 0.882
+      width: 0.09
+      height: 0.09
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.55
+      y: 0.752
+      width: 0.315
+      height: 0.066
+  - TerrainType: 3
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.568
+      y: 0.876
+      width: 0.226
+      height: 0.12
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.568
+      y: 0.876
+      width: 0.226
+      height: 0.12
+  - TerrainType: 5
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.758
+      y: 0.252
+      width: 0.12
+      height: 0.116
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.55
+      y: 0.752
+      width: 0.315
+      height: 0.066
+  - TerrainType: 6
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.884
+      y: 0.382
+      width: 0.058
+      height: 0.058
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.55
+      y: 0.752
+      width: 0.315
+      height: 0.066
+  - TerrainType: 7
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.415
+      y: 0.008
+      width: 0.087
+      height: 0.087
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.568
+      y: 0.876
+      width: 0.226
+      height: 0.12
+  - TerrainType: 8
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.216
+      y: 0.106
+      width: 0.094
+      height: 0.096
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.55
+      y: 0.752
+      width: 0.315
+      height: 0.066
+  DecalUvs:
+  - DecalType: 1
+    UvRect:
+      serializedVersion: 2
+      x: 0.002
+      y: 0.752
+      width: 0.246
+      height: 0.246
+  - DecalType: 2
+    UvRect:
+      serializedVersion: 2
+      x: 0.252
+      y: 0.752
+      width: 0.246
+      height: 0.246
+  - DecalType: 3
+    UvRect:
+      serializedVersion: 2
+      x: 0.502
+      y: 0.752
+      width: 0.246
+      height: 0.246
+  - DecalType: 9
+    UvRect:
+      serializedVersion: 2
+      x: 0.002
+      y: 0.502
+      width: 0.246
+      height: 0.246
+  - DecalType: 10
+    UvRect:
+      serializedVersion: 2
+      x: 0.252
+      y: 0.502
+      width: 0.246
+      height: 0.246
+  - DecalType: 5
+    UvRect:
+      serializedVersion: 2
+      x: 0.515
+      y: 0.498
+      width: 0.246
+      height: 0.246
+  - DecalType: 6
+    UvRect:
+      serializedVersion: 2
+      x: 0.002
+      y: 0.252
+      width: 0.246
+      height: 0.246
+  - DecalType: 7
+    UvRect:
+      serializedVersion: 2
+      x: 0.252
+      y: 0.252
+      width: 0.246
+      height: 0.246
+  - DecalType: 4
+    UvRect:
+      serializedVersion: 2
+      x: 0.742
+      y: 0.002
+      width: 0.254
+      height: 0.254
+  - DecalType: 8
+    UvRect:
+      serializedVersion: 2
+      x: 0.742
+      y: 0.002
+      width: 0.254
+      height: 0.254

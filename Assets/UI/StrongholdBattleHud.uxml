@@ -1,0 +1,221 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/StrongholdBattleHud.uss" />
+
+    <ui:VisualElement name="hud-root" class="hud-root" picking-mode="Ignore">
+
+        <!-- ── TOP ROW ────────────────────────────────────────────────────────── -->
+        <ui:VisualElement class="top-row" picking-mode="Ignore">
+
+            <!-- TOP-LEFT: Red Exit (ESC) + Mode/Ping + Collapsible Dev Tools -->
+            <ui:VisualElement class="top-left-cluster" picking-mode="Ignore">
+                <ui:VisualElement class="exit-col">
+                    <ui:Button name="btn-exit" class="exit-btn" text="↩" />
+                    <ui:Label class="keycap" text="ESC" />
+                </ui:VisualElement>
+                <ui:VisualElement class="mode-info-col" picking-mode="Ignore">
+                    <ui:Label class="mode-title" text="终极模拟" />
+                    <ui:Label class="ping-label" text="46ms" />
+                    <ui:Button name="btn-toggle-dev" class="dev-toggle-btn" text="⚙ 场景/视角" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- TOP-CENTER: Tier 1 Match Bar + Tier 2 Horizontal Circular Bonds -->
+            <ui:VisualElement class="top-center-cluster" picking-mode="Ignore">
+                <ui:VisualElement class="match-bar">
+                    <ui:Button name="btn-search-left" class="match-icon-btn" text="🔍" />
+                    <ui:VisualElement class="round-chip">
+                        <ui:Label class="round-prefix" text="回合" />
+                        <ui:Label name="round-num-label" class="round-num" text="12" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="phase-pill" class="phase-pill">
+                        <ui:Label name="phase-label" class="phase-label" text="休息一下" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="life-chip">
+                        <ui:Label class="life-icon" text="♜" />
+                        <ui:Label name="hp-label" class="life-num" text="30" />
+                    </ui:VisualElement>
+                    <ui:Button name="btn-speed" class="match-icon-btn match-icon-btn--gold" text="▶▶" />
+                </ui:VisualElement>
+
+                <!-- Horizontal Circular Bond Row directly below Match Bar -->
+                <ui:VisualElement name="bond-row" class="bond-horizontal-row">
+                    <ui:VisualElement class="bond-badge bond-badge--active">
+                        <ui:VisualElement name="bond-icon-0" class="bond-circle-icon" />
+                        <ui:Label class="bond-count" text="214" />
+                        <ui:Label class="bond-name" text="不屈" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="bond-badge bond-badge--active">
+                        <ui:VisualElement name="bond-icon-1" class="bond-circle-icon" />
+                        <ui:Label class="bond-count" text="73" />
+                        <ui:Label class="bond-name" text="乌萨斯" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="bond-badge bond-badge--active">
+                        <ui:VisualElement name="bond-icon-2" class="bond-circle-icon" />
+                        <ui:Label class="bond-count" text="MAX" />
+                        <ui:Label class="bond-name" text="绝技" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="bond-badge bond-badge--inactive">
+                        <ui:VisualElement name="bond-icon-3" class="bond-circle-icon" />
+                        <ui:Label class="bond-count" text="2" />
+                        <ui:Label class="bond-name" text="聚合" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="bond-badge bond-badge--inactive">
+                        <ui:VisualElement name="bond-icon-4" class="bond-circle-icon" />
+                        <ui:Label class="bond-count" text="0" />
+                        <ui:Label class="bond-name" text="灵巧" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="bond-badge bond-badge--inactive">
+                        <ui:VisualElement name="bond-icon-5" class="bond-circle-icon" />
+                        <ui:Label class="bond-count" text="0" />
+                        <ui:Label class="bond-name" text="奇迹" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="bond-badge bond-badge--inactive">
+                        <ui:VisualElement name="bond-icon-6" class="bond-circle-icon" />
+                        <ui:Label class="bond-count" text="0" />
+                        <ui:Label class="bond-name" text="突袭" />
+                    </ui:VisualElement>
+                    <ui:Label class="keycap bond-keycap" text="W" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- TOP-RIGHT: Digital Countdown + Ready Button + Inspect Avatar -->
+            <ui:VisualElement class="top-right-cluster" picking-mode="Ignore">
+                <ui:VisualElement class="countdown-box">
+                    <ui:VisualElement class="countdown-num-col">
+                        <ui:Label name="countdown-label" class="countdown-digits" text="53" />
+                        <ui:Label class="countdown-sub" text="COUNTDOWN" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="countdown-vbar-bg">
+                        <ui:VisualElement name="countdown-bar-fill" class="countdown-vbar-fill" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:Button name="btn-ready" class="ready-btn" text="✕ 取消准备" />
+                <ui:VisualElement class="ready-status-row" picking-mode="Ignore">
+                    <ui:Label class="keycap" text="C" />
+                    <ui:Label name="ready-pips" class="ready-pips" text="[ ● ○ ]" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="inspect-row">
+                    <ui:Button name="btn-cam-lock" class="inspect-btn" text="🔒 Y" />
+                    <ui:VisualElement class="player-avatar-ring">
+                        <ui:Label class="avatar-text" text="查看" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+
+        <!-- FLOATING COLLAPSIBLE DEV / STAGE / CAMERA BAR (Toggled from top-left) -->
+        <ui:VisualElement name="dev-drawer" class="dev-drawer is-hidden">
+            <ui:Label name="stage-title-label" class="dev-stage-title" text="M01 沙地绿洲 I (Sand)" />
+            <ui:VisualElement class="dev-btn-row">
+                <ui:Button name="btn-prev-stage" class="dev-btn" text="&lt; 上一地图" />
+                <ui:Button name="btn-next-stage" class="dev-btn" text="下一地图 &gt;" />
+                <ui:Button name="btn-toggle-procedural" class="dev-btn dev-btn--cyan" text="程序化/官方" />
+                <ui:Button name="btn-gen-random" class="dev-btn dev-btn--gold" text="随机生成" />
+            </ui:VisualElement>
+            <ui:VisualElement class="dev-btn-row">
+                <ui:Button name="btn-view-mode" class="dev-btn" text="视角: 全览 (ALL)" />
+                <ui:Button name="btn-cam-quarter" class="dev-btn" text="1/4 视角 (1)" />
+                <ui:Button name="btn-cam-full" class="dev-btn" text="全盘视角 (4)" />
+            </ui:VisualElement>
+            <ui:Label name="cam-span-label" class="dev-stage-title" text="视野: 13.0 × 7.9 格 | 最窄:13 最宽:21" />
+            <ui:VisualElement class="dev-btn-row">
+                <ui:Button name="btn-min-dec" class="dev-btn" text="最窄 -" />
+                <ui:Button name="btn-min-inc" class="dev-btn" text="最窄 +" />
+                <ui:Button name="btn-max-dec" class="dev-btn" text="最宽 -" />
+                <ui:Button name="btn-max-inc" class="dev-btn" text="最宽 +" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- ── MIDDLE ROW: Left 4 Square Equipment/Tactic Slots ──────────────── -->
+        <ui:VisualElement class="middle-row" picking-mode="Ignore">
+            <ui:VisualElement class="left-item-column">
+                <ui:Button name="item-slot-0" class="item-slot">
+                    <ui:VisualElement name="item-icon-0" class="item-slot-icon" picking-mode="Ignore" />
+                    <ui:Label class="item-slot-badge" text="9" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="item-slot-1" class="item-slot item-slot--dim">
+                    <ui:VisualElement name="item-icon-1" class="item-slot-icon" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="item-slot-2" class="item-slot item-slot--highlight">
+                    <ui:VisualElement name="item-icon-2" class="item-slot-icon" picking-mode="Ignore" />
+                    <ui:Label class="item-slot-badge" text="1" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="item-slot-3" class="item-slot">
+                    <ui:VisualElement name="item-icon-3" class="item-slot-icon" picking-mode="Ignore" />
+                    <ui:Label class="item-slot-badge" text="7" picking-mode="Ignore" />
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- EXPANDABLE SHOP DRAWER (Hidden by default like real game; opens on Bottom-Right Shop click) -->
+        <ui:VisualElement name="shop-drawer" class="shop-drawer is-hidden">
+            <ui:VisualElement class="shop-drawer-actions">
+                <ui:Button name="btn-shop-upgrade" class="shop-util-btn" text="升级商店 (4G)" />
+                <ui:Button name="btn-shop-refresh" class="shop-util-btn" text="刷新 (2G)" />
+                <ui:Button name="btn-shop-freeze" class="shop-util-btn" text="冻结商店" />
+            </ui:VisualElement>
+            <ui:VisualElement class="shop-card-tray">
+                <ui:Button class="shop-card">
+                    <ui:VisualElement class="shop-card-frame shop-card-frame--normal" picking-mode="Ignore" />
+                    <ui:Label class="shop-card-title" text="先锋干员" picking-mode="Ignore" />
+                    <ui:Label class="shop-card-price" text="1 资金" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button class="shop-card">
+                    <ui:VisualElement class="shop-card-frame shop-card-frame--normal" picking-mode="Ignore" />
+                    <ui:Label class="shop-card-title" text="狙击干员" picking-mode="Ignore" />
+                    <ui:Label class="shop-card-price" text="2 资金" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button class="shop-card">
+                    <ui:VisualElement class="shop-card-frame shop-card-frame--five" picking-mode="Ignore" />
+                    <ui:Label class="shop-card-title" text="重装干员" picking-mode="Ignore" />
+                    <ui:Label class="shop-card-price" text="3 资金" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button class="shop-card">
+                    <ui:VisualElement class="shop-card-frame shop-card-frame--five" picking-mode="Ignore" />
+                    <ui:Label class="shop-card-title" text="医疗干员" picking-mode="Ignore" />
+                    <ui:Label class="shop-card-price" text="4 资金" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button class="shop-card">
+                    <ui:VisualElement class="shop-card-frame shop-card-frame--six" picking-mode="Ignore" />
+                    <ui:Label class="shop-card-title" text="核心干员" picking-mode="Ignore" />
+                    <ui:Label class="shop-card-price" text="5 资金" picking-mode="Ignore" />
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- ── BOTTOM ROW: Chat (Left) + Ready Pill (Center) + Shop Button (Right) -->
+        <ui:VisualElement class="bottom-row" picking-mode="Ignore">
+
+            <!-- BOTTOM-LEFT: Chat / Emote -->
+            <ui:Button name="btn-chat" class="chat-btn" text="💬  交流" />
+
+            <!-- BOTTOM-CENTER: Emerald Ready Status Pill -->
+            <ui:VisualElement name="ready-banner-pill" class="ready-banner-pill">
+                <ui:Label name="ready-banner-text" class="ready-banner-text" text="☑  已就绪，正在等待进入模拟" />
+            </ui:VisualElement>
+
+            <!-- BOTTOM-RIGHT: Deploy Limit + Compact Shop Trigger Card -->
+            <ui:VisualElement class="bottom-right-shop" picking-mode="Ignore">
+                <ui:Label name="deploy-limit-label" class="deploy-limit-pill" text="剩余可放置角色：0" />
+                <ui:Button name="btn-shop-toggle" class="shop-trigger-card">
+                    <ui:VisualElement class="shop-trigger-top" picking-mode="Ignore">
+                        <ui:Label class="shop-gold-icon" text="◆" picking-mode="Ignore" />
+                        <ui:Label name="funds-label" class="shop-gold-val" text="12" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="shop-trigger-bottom" picking-mode="Ignore">
+                        <ui:VisualElement class="shop-lv-badge" picking-mode="Ignore">
+                            <ui:Label class="shop-lv-sub" text="LEVEL" picking-mode="Ignore" />
+                            <ui:Label name="shop-level-label" class="shop-lv-num" text="V" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:Label class="shop-open-hint" text="商店" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff0b3477b5add4a4a8133d3096ef29d1, type: 3}
+  m_Name: TileBlockCatalog_Default
+  m_EditorClassIdentifier: Assembly-CSharp::ArkChess.Board.TileBlockCatalog
+  Blocks:
+  - BlockId: road
+    DisplayName: "\u5730\u9762\u9053\u8DEF (\u8FD1\u6218)"
+    ShortCode: RD
+    Category: 0
+    TerrainType: 1
+    DefaultDeployability: 1
+    DefaultDecal: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.56, g: 0.59, b: 0.63, a: 1}
+    CustomPrefab: {fileID: 0}
+    ReplaceProceduralMesh: 0
+  - BlockId: highground
+    DisplayName: "\u9AD8\u53F0 (\u8FDC\u7A0B)"
+    ShortCode: HG
+    Category: 0
+    TerrainType: 2
+    DefaultDeployability: 2
+    DefaultDecal: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.28, g: 0.34, b: 0.44, a: 1}
+    CustomPrefab: {fileID: 0}
+    ReplaceProceduralMesh: 0
+  - BlockId: forbidden
+    DisplayName: "\u4E0D\u53EF\u90E8\u7F72\u5899\u4F53"
+    ShortCode: XX
+    Category: 0
+    TerrainType: 3
+    DefaultDeployability: 0
+    DefaultDecal: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.22, g: 0.22, b: 0.24, a: 1}
+    CustomPrefab: {fileID: 0}
+    ReplaceProceduralMesh: 0
+  - BlockId: water
+    DisplayName: "\u6C34\u57DF / \u6CB3\u9053"
+    ShortCode: WT
+    Category: 0
+    TerrainType: 4
+    DefaultDeployability: 0
+    DefaultDecal: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.16, g: 0.55, b: 0.68, a: 1}
+    CustomPrefab: {fileID: 0}
+    ReplaceProceduralMesh: 0
+  - BlockId: void
+    DisplayName: "\u7A7A\u6D1E / \u6E05\u9664"
+    ShortCode: --
+    Category: 3
+    TerrainType: 0
+    DefaultDeployability: 0
+    DefaultDecal: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.1, g: 0.11, b: 0.13, a: 1}
+    CustomPrefab: {fileID: 0}
+    ReplaceProceduralMesh: 0
+  - BlockId: enemy_spawn
+    DisplayName: "\u7EA2\u95E8 (\u51FA\u602A\u53E3)"
+    ShortCode: SP
+    Category: 1
+    TerrainType: 7
+    DefaultDeployability: 0
+    DefaultDecal: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.84, g: 0.24, b: 0.22, a: 1}
+    CustomPrefab: {fileID: 8551918020406509920, guid: 980df646cf6d56344a6ecfa17841aaa0, type: 3}
+    ReplaceProceduralMesh: 0
+  - BlockId: protect_goal
+    DisplayName: "\u84DD\u95E8 (\u4FDD\u62A4\u76EE\u6807)"
+    ShortCode: GL
+    Category: 1
+    TerrainType: 8
+    DefaultDeployability: 0
+    DefaultDecal: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.2, g: 0.54, b: 0.92, a: 1}
+    CustomPrefab: {fileID: 1128076951472598259, guid: c2b99613022262343bbc7e9300c0b8b2, type: 3}
+    ReplaceProceduralMesh: 0
+  - BlockId: reinforce_pad
+    DisplayName: "\u589E\u63F4 / \u624B\u724C\u5E2D"
+    ShortCode: RF
+    Category: 1
+    TerrainType: 5
+    DefaultDeployability: 3
+    DefaultDecal: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.82, g: 0.66, b: 0.2, a: 1}
+    CustomPrefab: {fileID: 0}
+    ReplaceProceduralMesh: 0
+  - BlockId: equip_pad
+    DisplayName: "\u88C5\u5907\u5E2D"
+    ShortCode: EQ
+    Category: 1
+    TerrainType: 6
+    DefaultDeployability: 0
+    DefaultDecal: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.32, g: 0.72, b: 0.42, a: 1}
+    CustomPrefab: {fileID: 0}
+    ReplaceProceduralMesh: 0
+  - BlockId: buff_heal
+    DisplayName: "\u6CBB\u7597\u683C (+)"
+    ShortCode: +H
+    Category: 2
+    TerrainType: 1
+    DefaultDeployability: 1
+    DefaultDecal: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.24, g: 0.78, b: 0.9, a: 1}
+    CustomPrefab: {fileID: 0}
+    ReplaceProceduralMesh: 0
+  - BlockId: buff_def
+    DisplayName: "\u9632\u5FA1\u589E\u76CA\u683C"
+    ShortCode: DF
+    Category: 2
+    TerrainType: 1
+    DefaultDeployability: 1
+    DefaultDecal: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.92, g: 0.72, b: 0.22, a: 1}
+    CustomPrefab: {fileID: 0}
+    ReplaceProceduralMesh: 0
+  - BlockId: buff_atk
+    DisplayName: "\u9AD8\u53F0\u653B\u8DDD\u589E\u76CA"
+    ShortCode: AT
+    Category: 2
+    TerrainType: 2
+    DefaultDeployability: 2
+    DefaultDecal: 4
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.9, g: 0.46, b: 0.18, a: 1}
+    CustomPrefab: {fileID: 0}
+    ReplaceProceduralMesh: 0
+  - BlockId: buff_haste
+    DisplayName: "\u52A0\u901F\u683C (>>)"
+    ShortCode: '>>'
+    Category: 2
+    TerrainType: 1
+    DefaultDeployability: 1
+    DefaultDecal: 8
+    UseCustomElevation: 0
+    CustomElevation: 0
+    PreviewColor: {r: 0.86, g: 0.8, b: 0.24, a: 1}
+    CustomPrefab: {fileID: 0}
+    ReplaceProceduralMesh: 0

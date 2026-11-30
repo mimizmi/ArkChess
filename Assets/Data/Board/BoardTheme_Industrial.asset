@@ -1,0 +1,195 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b6e6ee377cb1c74cb561adee31d5596, type: 3}
+  m_Name: BoardTheme_Industrial
+  m_EditorClassIdentifier: Assembly-CSharp::ArkChess.Board.BoardThemeAsset
+  ThemeId: industrial
+  DisplayName: Industrial Initial (map_autochess_res)
+  MainTerrainMaterial: {fileID: 2100000, guid: b756e099d85aa92469304ecffd019266, type: 2}
+  BackgroundMaterial: {fileID: 2100000, guid: 054bacfb2726d6644a68f0ebc33e2f57, type: 2}
+  DecalMaterial: {fileID: 2100000, guid: 4c8b1a77bf7f90b42af5e20aee8fefee, type: 2}
+  WaterBedMaterial: {fileID: 2100000, guid: 054bacfb2726d6644a68f0ebc33e2f57, type: 2}
+  WaterSurfaceMaterial: {fileID: 2100000, guid: 597eecb6b1811cf4e9360879d167217d, type: 2}
+  RoadElevation: 0.2
+  HighGroundElevation: 0.55
+  ForbiddenElevation: 0.45
+  PadElevation: 0.24
+  WaterBedElevation: -0.86
+  WaterSurfaceElevation: -0.25
+  BackgroundElevation: -0.95
+  BaseSkirtElevation: -0.9
+  DecalZOffset: 0.015
+  BackgroundUvScale: {x: 1, y: 1}
+  WaterBedTilesPerUv: 4
+  TerrainUvs:
+  - TerrainType: 1
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.126
+      y: 0.626
+      width: 0.122
+      height: 0.122
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.504
+      y: 0.658
+      width: 0.211
+      height: 0.108
+  - TerrainType: 2
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.376
+      y: 0.876
+      width: 0.122
+      height: 0.122
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.504
+      y: 0.658
+      width: 0.211
+      height: 0.108
+  - TerrainType: 3
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.532
+      y: 0.506
+      width: 0.148
+      height: 0.146
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.504
+      y: 0.658
+      width: 0.211
+      height: 0.108
+  - TerrainType: 5
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.002
+      y: 0.252
+      width: 0.246
+      height: 0.246
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.004
+      y: 0.004
+      width: 0.122
+      height: 0.182
+  - TerrainType: 6
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.252
+      y: 0.252
+      width: 0.246
+      height: 0.246
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.004
+      y: 0.004
+      width: 0.122
+      height: 0.182
+  - TerrainType: 7
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.376
+      y: 0.626
+      width: 0.122
+      height: 0.122
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.504
+      y: 0.658
+      width: 0.211
+      height: 0.108
+  - TerrainType: 8
+    TopUvRect:
+      serializedVersion: 2
+      x: 0.394
+      y: 0.004
+      width: 0.12
+      height: 0.12
+    SideUvRect:
+      serializedVersion: 2
+      x: 0.004
+      y: 0.004
+      width: 0.122
+      height: 0.182
+  DecalUvs:
+  - DecalType: 1
+    UvRect:
+      serializedVersion: 2
+      x: 0.002
+      y: 0.752
+      width: 0.246
+      height: 0.246
+  - DecalType: 2
+    UvRect:
+      serializedVersion: 2
+      x: 0.252
+      y: 0.752
+      width: 0.246
+      height: 0.246
+  - DecalType: 3
+    UvRect:
+      serializedVersion: 2
+      x: 0.502
+      y: 0.752
+      width: 0.246
+      height: 0.246
+  - DecalType: 4
+    UvRect:
+      serializedVersion: 2
+      x: 0.002
+      y: 0.502
+      width: 0.246
+      height: 0.246
+  - DecalType: 5
+    UvRect:
+      serializedVersion: 2
+      x: 0.252
+      y: 0.502
+      width: 0.246
+      height: 0.246
+  - DecalType: 6
+    UvRect:
+      serializedVersion: 2
+      x: 0.502
+      y: 0.502
+      width: 0.246
+      height: 0.246
+  - DecalType: 7
+    UvRect:
+      serializedVersion: 2
+      x: 0.752
+      y: 0.502
+      width: 0.246
+      height: 0.246
+  - DecalType: 8
+    UvRect:
+      serializedVersion: 2
+      x: 0.002
+      y: 0.252
+      width: 0.246
+      height: 0.246
+  - DecalType: 9
+    UvRect:
+      serializedVersion: 2
+      x: 0.502
+      y: 0.002
+      width: 0.246
+      height: 0.246
+  - DecalType: 10
+    UvRect:
+      serializedVersion: 2
+      x: 0.752
+      y: 0.002
+      width: 0.246
+      height: 0.246
