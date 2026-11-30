@@ -1,0 +1,3211 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 658ae5f7642deec4da186cdab13d182d, type: 3}
+  m_Name: test19x21
+  m_EditorClassIdentifier: Assembly-CSharp::ArkChess.Board.BoardLayoutAsset
+  Cols: 21
+  Rows: 19
+  CellSize: 1
+  BackgroundMargin: 1.25
+  m_Cells:
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: water
+    TerrainType: 4
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: water
+    TerrainType: 4
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: water
+    TerrainType: 4
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: water
+    TerrainType: 4
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: water
+    TerrainType: 4
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: water
+    TerrainType: 4
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: water
+    TerrainType: 4
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: water
+    TerrainType: 4
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 1
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 1
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 1
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 2
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 2
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: reinforce_pad
+    TerrainType: 5
+    Zone: 2
+    Decal: 0
+    Deployability: 3
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 2
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: equip_pad
+    TerrainType: 6
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 3
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 4
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 4
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 2
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: water
+    TerrainType: 4
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 3
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 4
+    Decal: 6
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: water
+    TerrainType: 4
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: water
+    TerrainType: 4
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: enemy_spawn
+    TerrainType: 7
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: protect_goal
+    TerrainType: 8
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 4
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 4
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 4
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 4
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 3
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: enemy_spawn
+    TerrainType: 7
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 4
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 4
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: water
+    TerrainType: 4
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: protect_goal
+    TerrainType: 8
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 4
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: water
+    TerrainType: 4
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 2
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: highground
+    TerrainType: 2
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 1
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: road
+    TerrainType: 1
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 1
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 0
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 3
+  - BlockId: forbidden
+    TerrainType: 3
+    Zone: 5
+    Decal: 0
+    Deployability: 0
+    UseCustomElevation: 0
+    CustomElevation: 0
+    Variant: 2

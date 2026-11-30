@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MT_Gate_Blue_Holo
+  m_Shader: {fileID: 4800000, guid: c7087d8e981cfcf479406971a6b40516, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _CornerBoost: 0.3
+    - _EdgeWidth: 0.045
+    - _HeightFade: 1.1
+    - _PulseSpeed: 2.5
+    - _ScanlineFreq: 18
+    - _ScanlineIntensity: 0.35
+    - _ScanlineSpeed: 2.2
+    m_Colors:
+    - _EdgeColor: {r: 0.28, g: 0.84, b: 1, a: 0.95}
+    - _FillColor: {r: 0.15, g: 0.62, b: 0.95, a: 0.14}
+    - _MainColor: {r: 0.12, g: 0.58, b: 1, a: 0.52}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

@@ -1,0 +1,350 @@
+{
+  "stageId": "act3autochess_m05",
+  "boardCols": 21,
+  "boardRows": 19,
+  "light": {
+    "intensity": 2.0,
+    "color": [
+      0.9852941036224365,
+      0.8030246496200562,
+      0.637543261051178
+    ]
+  },
+  "materials": {
+    "MT_Syracuse_metro": {
+      "name": "MT_Syracuse_metro",
+      "isWater": false,
+      "mode": 0.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.0989999994635582,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "textures": {
+        "_BumpMap": {
+          "file": "TX_Syracuse_metro_N.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_EmissionMap": {
+          "file": "TX_Syracuse_metro_E.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_Syracuse_metro_D.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MetallicGlossMap": {
+          "file": "TX_Syracuse_metro_M.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_Syracuse_metro_common": {
+      "name": "MT_Syracuse_metro_common",
+      "isWater": false,
+      "mode": 1.0,
+      "cutoff": 0.5460000038146973,
+      "metallic": 0.23000000417232513,
+      "smoothness": 0.5350000262260437,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        0.9411764740943909,
+        0.9411764740943909,
+        0.9411764740943909,
+        1.0
+      ],
+      "emissionColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "textures": {
+        "_EmissionMap": {
+          "file": "TX_Syracuse_metro_common_E.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_Syracuse_metro_common_D.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MetallicGlossMap": {
+          "file": "TX_Syracuse_metro_common_M.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_Syracuse_metro_grass": {
+      "name": "MT_Syracuse_metro_grass",
+      "isWater": false,
+      "mode": 1.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "textures": {
+        "_MainTex": {
+          "file": "TX_Syracuse_metro_grass_D.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MetallicGlossMap": {
+          "file": "TX_Syracuse_metro_grass_M.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_Syracuse_metro_floor": {
+      "name": "MT_Syracuse_metro_floor",
+      "isWater": false,
+      "mode": 0.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.09300000220537186,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "textures": {
+        "_BumpMap": {
+          "file": "TX_Syracuse_metro_floor_N.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_Syracuse_metro_floor_D.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MetallicGlossMap": {
+          "file": "TX_Syracuse_metro_floor_M.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "chunks": [
+    {
+      "group": "BASE",
+      "material": "MT_Syracuse_metro",
+      "meshFile": "BASE__MT_Syracuse_metro.obj",
+      "verts": 112395,
+      "tris": 37465
+    },
+    {
+      "group": "BASE",
+      "material": "MT_Syracuse_metro_common",
+      "meshFile": "BASE__MT_Syracuse_metro_common.obj",
+      "verts": 240,
+      "tris": 80
+    },
+    {
+      "group": "BASE",
+      "material": "MT_Syracuse_metro_floor",
+      "meshFile": "BASE__MT_Syracuse_metro_floor.obj",
+      "verts": 171,
+      "tris": 57
+    },
+    {
+      "group": "BASE",
+      "material": "MT_Syracuse_metro_grass",
+      "meshFile": "BASE__MT_Syracuse_metro_grass.obj",
+      "verts": 1239,
+      "tris": 413
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_Syracuse_metro",
+      "meshFile": "HIDDEN_1__MT_Syracuse_metro.obj",
+      "verts": 29805,
+      "tris": 9935
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_Syracuse_metro_common",
+      "meshFile": "HIDDEN_1__MT_Syracuse_metro_common.obj",
+      "verts": 18,
+      "tris": 6
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_Syracuse_metro_grass",
+      "meshFile": "HIDDEN_1__MT_Syracuse_metro_grass.obj",
+      "verts": 672,
+      "tris": 224
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_Syracuse_metro",
+      "meshFile": "HIDDEN_2__MT_Syracuse_metro.obj",
+      "verts": 25863,
+      "tris": 8621
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_Syracuse_metro_common",
+      "meshFile": "HIDDEN_2__MT_Syracuse_metro_common.obj",
+      "verts": 18,
+      "tris": 6
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_Syracuse_metro_floor",
+      "meshFile": "HIDDEN_2__MT_Syracuse_metro_floor.obj",
+      "verts": 30,
+      "tris": 10
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_Syracuse_metro_grass",
+      "meshFile": "HIDDEN_2__MT_Syracuse_metro_grass.obj",
+      "verts": 12,
+      "tris": 4
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_Syracuse_metro",
+      "meshFile": "HIDDEN_3__MT_Syracuse_metro.obj",
+      "verts": 79755,
+      "tris": 26585
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_Syracuse_metro_common",
+      "meshFile": "HIDDEN_3__MT_Syracuse_metro_common.obj",
+      "verts": 96,
+      "tris": 32
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_Syracuse_metro_floor",
+      "meshFile": "HIDDEN_3__MT_Syracuse_metro_floor.obj",
+      "verts": 138,
+      "tris": 46
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_Syracuse_metro_grass",
+      "meshFile": "HIDDEN_3__MT_Syracuse_metro_grass.obj",
+      "verts": 669,
+      "tris": 223
+    }
+  ]
+}

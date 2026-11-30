@@ -1,0 +1,343 @@
+{
+  "stageId": "act3autochess_m12",
+  "boardCols": 21,
+  "boardRows": 19,
+  "light": {
+    "intensity": 2.200000047683716,
+    "color": [
+      0.8529411554336548,
+      0.8205017447471619,
+      0.38256919384002686
+    ]
+  },
+  "materials": {
+    "MT_church_tower": {
+      "name": "MT_church_tower",
+      "isWater": false,
+      "mode": 0.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "textures": {
+        "_BumpMap": {
+          "file": "TX_church_tower_N.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_EmissionMap": {
+          "file": "TX_church_tower_E.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_church_tower_D.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MetallicGlossMap": {
+          "file": "TX_church_tower_M.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_church_tower_Transparent": {
+      "name": "MT_church_tower_Transparent",
+      "isWater": false,
+      "mode": 1.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.0,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "textures": {
+        "_BumpMap": {
+          "file": "TX_church_tower_Transparent_N.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_church_tower_Transparent_D.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MetallicGlossMap": {
+          "file": "TX_church_tower_Transparent_M.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_church_tower_common": {
+      "name": "MT_church_tower_common",
+      "isWater": false,
+      "mode": 1.0,
+      "cutoff": 0.5,
+      "metallic": 0.5019999742507935,
+      "smoothness": 0.0,
+      "bumpScale": 1.0,
+      "emissionEnabled": false,
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "textures": {
+        "_EmissionMap": {
+          "file": "TX_church_tower_common_E.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_MainTex": {
+          "file": "TX_church_tower_common_D.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "MT_church_tower_water": {
+      "name": "MT_church_tower_water",
+      "isWater": true,
+      "mode": 2.0,
+      "cutoff": 0.5,
+      "metallic": 0.0,
+      "smoothness": 0.9750000238418579,
+      "bumpScale": 0.550000011920929,
+      "emissionEnabled": false,
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "emissionColor": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "textures": {
+        "_BumpMap": {
+          "file": "TX_SmoothWaves.png",
+          "scale": [
+            0.44999998807907104,
+            -0.20000000298023224
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_CausticsTex": {
+          "file": "TX_Caustics256.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "_WaterNoiseTex": {
+          "file": "TX_WaterNoise.png",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "offset": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "chunks": [
+    {
+      "group": "BASE",
+      "material": "MT_church_tower",
+      "meshFile": "BASE__MT_church_tower.obj",
+      "verts": 178392,
+      "tris": 59464
+    },
+    {
+      "group": "BASE",
+      "material": "MT_church_tower_Transparent",
+      "meshFile": "BASE__MT_church_tower_Transparent.obj",
+      "verts": 3510,
+      "tris": 1170
+    },
+    {
+      "group": "BASE",
+      "material": "MT_church_tower_water",
+      "meshFile": "BASE__MT_church_tower_water.obj",
+      "verts": 225,
+      "tris": 75
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_church_tower",
+      "meshFile": "HIDDEN_1__MT_church_tower.obj",
+      "verts": 55971,
+      "tris": 18657
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_church_tower_Transparent",
+      "meshFile": "HIDDEN_1__MT_church_tower_Transparent.obj",
+      "verts": 1044,
+      "tris": 348
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_church_tower_common",
+      "meshFile": "HIDDEN_1__MT_church_tower_common.obj",
+      "verts": 18,
+      "tris": 6
+    },
+    {
+      "group": "HIDDEN_1",
+      "material": "MT_church_tower_water",
+      "meshFile": "HIDDEN_1__MT_church_tower_water.obj",
+      "verts": 120,
+      "tris": 40
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_church_tower",
+      "meshFile": "HIDDEN_2__MT_church_tower.obj",
+      "verts": 57888,
+      "tris": 19296
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_church_tower_Transparent",
+      "meshFile": "HIDDEN_2__MT_church_tower_Transparent.obj",
+      "verts": 1029,
+      "tris": 343
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_church_tower_common",
+      "meshFile": "HIDDEN_2__MT_church_tower_common.obj",
+      "verts": 18,
+      "tris": 6
+    },
+    {
+      "group": "HIDDEN_2",
+      "material": "MT_church_tower_water",
+      "meshFile": "HIDDEN_2__MT_church_tower_water.obj",
+      "verts": 105,
+      "tris": 35
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_church_tower",
+      "meshFile": "HIDDEN_3__MT_church_tower.obj",
+      "verts": 97617,
+      "tris": 32539
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_church_tower_Transparent",
+      "meshFile": "HIDDEN_3__MT_church_tower_Transparent.obj",
+      "verts": 453,
+      "tris": 151
+    },
+    {
+      "group": "HIDDEN_3",
+      "material": "MT_church_tower_common",
+      "meshFile": "HIDDEN_3__MT_church_tower_common.obj",
+      "verts": 90,
+      "tris": 30
+    }
+  ]
+}
